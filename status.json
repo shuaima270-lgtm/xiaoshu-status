@@ -1,0 +1,38 @@
+{
+  "timestamp": "2026-02-27T20:53:00.000Z",
+  "gateway": {
+    "status": "online",
+    "url": "ws://127.0.0.1:18789",
+    "lastCheck": "2026/02/27 20:53:00"
+  },
+  "telegram": {
+    "status": "online",
+    "bot": "@ShuaishuaimaBot",
+    "lastMessage": "刚刚"
+  },
+  "cron": {
+    "total": 14,
+    "running": 14,
+    "lastRun": "2026/02/27 20:53:00"
+  },
+  "model": {
+    "name": "Kimi k2p5",
+    "status": "ready",
+    "fallback": ["Codex", "Codex-5.3"]
+  },
+  "performance": {
+    "memory": "142k / 262k",
+    "memoryPercent": 54,
+    "cacheHit": "97%",
+    "activeSessions": 10,
+    "skills": 18
+  },
+  "tasks": [
+    { "name": "OpenClawAutoRepair", "schedule": "每5分钟", "status": "success" },
+    { "name": "小红书MCP健康检查", "schedule": "每5分钟", "status": "success" },
+    { "name": "Polymarket交易分析", "schedule": "每15分钟", "status": "success" },
+    { "name": "每日全球市场早报", "schedule": "每天8:00", "status": "success" },
+    { "name": "AI搞钱研究所文章生成", "schedule": "每天14:00", "status": "success" },
+    { "name": "多源科技新闻晚报", "schedule": "每天20:00", "status": "success" }
+  ]
+}

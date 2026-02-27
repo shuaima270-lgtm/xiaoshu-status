@@ -1,0 +1,13 @@
+{
+  "name": "xiaoshu-status",
+  "version": "1.0.0",
+  "description": "小帅状态看板 - 公路公社AI助手实时系统监控",
+  "scripts": {
+    "start": "python -m http.server 8080",
+    "build": "echo 'Static site, no build needed'",
+    "deploy": "gh-pages -d ."
+  },
+  "keywords": ["openclaw", "status", "dashboard", "xiaoshu"],
+  "author": "公路公社",
+  "license": "MIT"
+}
